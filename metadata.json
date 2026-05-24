@@ -1,0 +1,6 @@
+{
+  "name": "Alex & Son Systems Prompt",
+  "description": "Internal document viewer and dashboard for the Alex & Son Computer Center Advanced Systems Prompt V2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
